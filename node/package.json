@@ -1,0 +1,1 @@
+{"description":"Live spot crypto bot for predicted-crypto-week-02 (Node 22+, stdlib only)","name":"nusantara-steady-trend-bot","private":true,"scripts":{"start":"node bot.mjs"},"type":"module","version":"1.0.0"}
